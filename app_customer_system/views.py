@@ -9,7 +9,7 @@ def home(request):
 class SignUp(CreateView):
     form_class = CustomerCreationForm
     success_url = reverse_lazy('home')
-    template_name = "accounts/signup.html"
+    template_name = "signup.html"
 
 class CustomLoginView(LoginView):
-    template_name = "accounts/login.html"
+    template_name = "login.html"

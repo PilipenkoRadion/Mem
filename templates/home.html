@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div class="home-content">
+    <h1>Добро пожаловать!</h1>
+    <p>Регистрация 67 - ваш надежный партнер</p>
+    {% if not user.is_authenticated %}
+    <div class="home-buttons">
+        <a href="{% url 'login' %}">Войти</a>
+        <a href="{% url 'signup' %}">Зарегистрироваться</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
